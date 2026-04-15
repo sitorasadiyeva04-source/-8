@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: #f5f9ff;
+}
+
+.container {
+    width: 1100px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 0;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav a {
+    margin-left: 30px;
+    color: #7d7987;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 0;
+}
+
+.hero-left h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-left p {
+    color: #7d7987;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: #458ff6;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+}
+
+/* SERVICES */
+.services {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.subtitle {
+    color: #7d7987;
+    margin: 10px 0 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.card.active {
+    background: #458ff6;
+    color: white;
+}
+
+/* INFO */
+.info {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 0;
+}
+
+.btn-outline {
+    border: 1px solid #458ff6;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: #458ff6;
+    background: none;
+}
+
+/* ARTICLES */
+.articles {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.article-cards {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.article {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    width: 300px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.article img {
+    width: 100%;
+}
+
+.article h3 {
+    padding: 15px;
+}
+
+.article p {
+    padding: 0 15px 20px;
+    color: #7d7987;
+}
+
+/* FOOTER */
+.footer {
+    background: linear-gradient(90deg, #67c3f3, #5a98f2);
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
